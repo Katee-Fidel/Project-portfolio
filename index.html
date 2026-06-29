@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Fidel M. Katee — Backend & Agentic AI Engineer</title>
+  <meta name="description" content="Nairobi-based full-stack engineer (Python · Django · PostgreSQL) building grounded, agentic AI systems." />
+  <meta property="og:title" content="Your Name — Backend & Agentic AI Engineer" />
+  <meta property="og:description" content="Backend craft meets agentic AI. Case studies, certifications, and the Ukalaa Universe." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top"><span class="brand-mark">👾</span> Fidel M. Katee</a>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#insights">Insights</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn btn-ghost">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Nairobi · Backend × Agentic AI</p>
+          <h1 class="display">
+            I engineer the <span class="accent">quiet backends</span> and the <span class="accent-2">thinking agents</span> on top of them.
+          </h1>
+          <p class="lede">
+            Full-stack engineer working in Python, Django and PostgreSQL — designing retrieval-grounded, multi-agent systems that behave reliably outside the demo.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#work">See the work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-orb" aria-hidden="true">
+          <div class="orb"></div>
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDY -->
+    <section id="work" class="section">
+      <p class="eyebrow">Featured case study</p>
+      <h2 class="h2">AI Safari × FinSoko — Grounding financial intelligence with RAG</h2>
+
+      <a class="project-shot" href="https://agent-pride.onrender.com/" target="_blank" rel="noopener" aria-label="Open the live FinSoko / Agent Pride app">
+        <img src="assets/finsoko.png" alt="Screenshot of the FinSoko Agent Pride app showing investment guidance from financial signals" loading="lazy" />
+        <span class="project-shot-tag">Live · agent-pride.onrender.com ↗</span>
+      </a>
+
+      <div class="case-grid">
+        <article class="case-card">
+          <h3>The Problem</h3>
+          <p>FinSoko, an early-stage fintech, was processing financial statements and customer records by hand. Analysts spent hours reconciling formats, and decision turnaround lagged behind product velocity.</p>
+        </article>
+
+        <article class="case-card">
+          <h3>The AI Intervention</h3>
+          <p>I designed a Retrieval-Augmented Generation pipeline that grounds an LLM in FinSoko's own ledgers and policy docs — vector retrieval first, generation second — so answers cite the source row instead of hallucinating it.</p>
+        </article>
+
+        <article class="case-card">
+          <h3>The Stack</h3>
+          <ul class="stack">
+            <li><strong>Python</strong> — ingestion, embedding, evaluation harness</li>
+            <li><strong>Django</strong> — auth, REST API, audit trail for every agent call</li>
+            <li><strong>PostgreSQL + pgvector</strong> — single source of truth and retrieval index</li>
+          </ul>
+        </article>
+
+        <article class="case-card">
+          <h3>The Outcome &amp; Lessons</h3>
+          <p>Manual review collapsed from hours to minutes — but the bigger lesson was about <em>data hygiene</em>: most agent failures traced back to messy upstream data, not the model. Chunking strategy, schema discipline and eval datasets matter more than prompt cleverness.</p>
+        </article>
+      </div>
+
+      <p class="project-links">
+        <a class="btn btn-primary" href="https://agent-pride.onrender.com/" target="_blank" rel="noopener">Visit the live app ↗</a>
+      </p>
+    </section>
+
+    <!-- INSIGHTS -->
+    <section id="insights" class="section section-alt">
+      <p class="eyebrow">Insights</p>
+      <h2 class="h2">On orchestration &amp; agent reliability</h2>
+      <p class="prose">
+        My recent IBM SkillsBuild work — <strong>Introduction to RAG</strong>, <strong>Multiagent Systems</strong> and <strong>AI Agents</strong> — sharpened a conviction I now build around: a useful agent is mostly a <em>well-orchestrated</em> agent. Retrieval grounds it in truth, role separation keeps reasoning auditable, and guardrails on tool-use turn a clever demo into a system you can ship. I optimise for reliability before autonomy.
+      </p>
+      <ul class="badges">
+        <li>IBM · Introduction to RAG</li>
+        <li>IBM · Multiagent Systems</li>
+        <li>IBM · AI Agents</li>
+      </ul>
+    </section>
+
+    <!-- ABOUT / UKALAA -->
+    <section id="about" class="section">
+      <p class="eyebrow">Ukalaa Universe</p>
+      <h2 class="h2">Engineering with an Afrofuturist lens</h2>
+      <p class="prose">
+        Alongside engineering work I build the <strong>Ukalaa Universe</strong> — a comic-led world exploring African futures through technology and myth. The visual language of this site borrows from that project: deep night skies, gold leaf, terracotta earth, and ivory typography.
+      </p>
+
+      <figure class="project-shot project-shot--frame">
+        <img src="assets/ukalaa.png" alt="Concept panels from the Ukalaa Universe comic — Afrofuturist market scenes, neon motorbikes and tech-priority lanes" loading="lazy" />
+        <figcaption class="project-shot-tag project-shot-tag--muted">
+          In development · running locally at <code>http://localhost</code>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <h2 class="h2">Let's build something grounded.</h2>
+      <p class="prose">Open to backend &amp; agentic AI roles, contracts, and collaborations.</p>
+      <a class="btn btn-primary" href="mailto:kateefidel@gmail.com">kateefidel@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Fidel M. Katee · Built with HTML, CSS &amp; vanilla JS · Nairobi</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
